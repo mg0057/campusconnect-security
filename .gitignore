@@ -1,0 +1,4 @@
+node_modules/
+campus.db
+uploads_private/*
+!uploads_private/.gitkeep
